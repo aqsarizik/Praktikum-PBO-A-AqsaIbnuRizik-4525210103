@@ -109,4 +109,4 @@ Pada versi PHP, contoh transaksi peminjaman dan pengolahan koleksi ditampilkan m
 # Hasil php
 ![main Java](https://github.com/aqsarizik/Praktikum-PBO-A-AqsaIbnuRizik-4525210103/blob/main/per11/stater/ss%20run%20dan%20main/main-java.png)
 # Output
-![main Java](output-php.png)
+![main Java](https://github.com/aqsarizik/Praktikum-PBO-A-AqsaIbnuRizik-4525210103/blob/main/per11/stater/ss%20run%20dan%20main/output-php.png)
